@@ -1,2 +1,3 @@
 # resources
-This repo contains all the links and 
+This repo contains all the links and things
+
