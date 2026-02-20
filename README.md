@@ -1,4 +1,10 @@
-# resources
+1st# resources
 This repo contains all the links and things in this
 
- github : https://cs50.harvard.edu
+  ••••••••••••••••••••••••••••••••••••••••••••
+  🔴🟡🟢 AI Tools To Create Website
+  Bubble
+  Lovable
+  Caffine.ai
+  Google AI Studio
+  
