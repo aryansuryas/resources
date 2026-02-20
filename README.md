@@ -1,8 +1,8 @@
 1st# resources
 This repo contains all the links and things in this
 
-  ••••••••••••••••••••••••••••••••••••••••••••
-  🔴🟡🟢 AI Tools To Create Website
+  ••••••••••••••••••••••••••••••••••••••••••••                            
+  🔴🟡🟢 AI Tools To Create Website.                         
   Bubble
   Lovable
   Caffine.ai
