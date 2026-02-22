@@ -23,7 +23,7 @@ Get All Unique Emojies : https://emojidb.org/
 Top General AI Assistants                
                                           
 ChatGPT (OpenAI) – Chat, writing, coding, research & more: https://chat.openai.com/                     
-Google Gemini AI – Multimodal assistance, integrates with Google apps: https://gemini.google.com/
+Google Gemini AI – Multimodal assistance, integrates with Google apps: https://gemini.google.com/                                              
 Claude (Anthropic) – Long-context reasoning and professional workflows: https://claude.ai/               
 Microsoft Copilot – AI help across Microsoft 365 applications: https://www.microsoft.com/en-us/microsoft-365/copilot                  
                                                 
