@@ -6,3 +6,8 @@ This repo contains all the links and things in this
   Bubble , Lovable ,Caffine.ai , Google AI Studio , Gemini , Claude AI , Gg
   
   
+🔴🟡🟢YT : :
+Brocode
+engineering in kannada
+Shradha kapra 
+CodeWithHarry
