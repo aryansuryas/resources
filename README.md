@@ -1,5 +1,5 @@
  # Resources
-This repo contains all the links and things in this
+ 
 
   ••••••••••••••••••••••••••••••••••••••••••••                            
   🔴🟡🟢 AI Tools To Create Website.                             
