@@ -57,4 +57,9 @@ Perplexity AI Pro – Professional research/analysis (paid) : https://www.perple
 
 
 
+🔴🟡🟢 Software and companies                                                         
+
+Oracle                                                              
+Adobe                                                                        
+J P Morgan & Chase
 
