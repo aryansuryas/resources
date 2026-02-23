@@ -9,11 +9,11 @@
   Claude AI                         
   
   
-🔴🟡🟢YT : :
-Brocode
-engineering in kannada
-Shradha kapra 
-CodeWithHarry
+🔴🟡🟢YT :                                       
+Brocode                                                     
+engineering in kannada                                             
+Shradha kapra                                     
+CodeWithHarry                                                  
 
 🔴🟡🟢 Websites    
 All Ai Tools Hub: https://seofai.com/                                           
@@ -57,7 +57,6 @@ Perplexity AI Pro – Professional research/analysis (paid) : https://www.perple
 
 
 🔴🟡🟢 Software and companies                                                         
-
 Oracle                                                              
 Adobe                                                                        
 J P Morgan & Chase
