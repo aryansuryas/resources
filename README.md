@@ -53,3 +53,8 @@ Sora (OpenAI) – AI text-to-video generation : https://www.openai.com/sora/
 n8n – Workflow automation & integrations ; https://n8n.io/                
 Runway – AI video & creative tools : https://runwayml.com/             
 Perplexity AI Pro – Professional research/analysis (paid) : https://www.perplexity.ai/pro          
+
+
+
+
+
