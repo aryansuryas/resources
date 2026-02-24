@@ -13,11 +13,15 @@
 Brocode                                                     
 engineering in kannada                                             
 Shradha kapra                                     
-CodeWithHarry                                                  
+CodeWithHarry     
+js  traversy media..    
 
 🔴🟡🟢 Websites    
-All Ai Tools Hub: https://seofai.com/                                           
-Get All Unique Emojies : https://emojidb.org/                                 
+All AI Tools Hub: https://seofai.com/                                           
+Get All Unique Emojies : https://emojidb.org/        
+Bootstrap :  HTML/ CSS Fundamentals
+animate.css : contains different Styles with CODE.
+
 
 Top General AI Assistants  
                                           
