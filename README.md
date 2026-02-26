@@ -51,7 +51,7 @@ OpenClaw (autonomous assistant) – Open-source AI task automation : https://ope
 ElevenLabs – Advanced voice cloning & synthesis : https://elevenlabs.com/           
 Sora (OpenAI) – AI text-to-video generation : https://www.openai.com/sora/           
 
-⚙️ Other Useful AI Tools                       
+⚙️ Other Useful AI Tools.                      
             
 n8n – Workflow automation & integrations ; https://n8n.io/                
 Runway – AI video & creative tools : https://runwayml.com/             
