@@ -14,7 +14,7 @@ Brocode
 engineering in kannada                                             
 Shradha kapra                                     
 CodeWithHarry     
-js  traversy media..    
+JS traversy media..    
 
 🔴🟡🟢 Websites    
 All AI Tools Hub: https://seofai.com/                                           
