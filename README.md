@@ -5,7 +5,7 @@
   Lovable                   
   Caffine.ai                      
   Google AI Studio                 
-  Gemini                 
+  Gemini.                 
   Claude AI                         
   
   
