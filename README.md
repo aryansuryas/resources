@@ -18,7 +18,7 @@ CodeWithHarry
 JS traversy media..    
 
 🔴🟡🟢 Websites    
-All AI Tools Hub: https://seofai.com/                                           
+All AI Tools Hub: https://seofai.com/        ✅                                     
 Get All Unique Emojies : https://emojidb.org/        
 Bootstrap :  HTML/ CSS Fundamentals
 animate.css : contains different Styles with CODE.
