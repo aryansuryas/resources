@@ -12,11 +12,11 @@
   
   
 🔴🟡🟢YT :                                       
-Brocode                                                     
-engineering in kannada                                             
-Shradha kapra                                     
-CodeWithHarry     
-JS traversy media..    
+Brocode                                                       
+engineering in kannada                                               
+Shradha kapra                                      
+CodeWithHarry        
+JS traversy media..        
 
 🔴🟡🟢 Websites    
 All AI Tools Hub: https://seofai.com/        ✅                                     
