@@ -6,7 +6,8 @@
   Caffine.ai       ✅               
   Google AI Studio                 
   Gemini.                 
-  Claude AI   
+  Claude AI  
+  Grok AI
   
   
   
@@ -59,5 +60,5 @@ Runway – AI video & creative tools : https://runwayml.com/
 Perplexity AI Pro – Professional research/analysis (paid) : https://www.perplexity.ai/pro          
 
 
-Grok A
+
 
