@@ -7,8 +7,9 @@
   Google AI Studio                 
   Gemini.                 
   Claude AI  
-  Grok AI
-  WHISPER FLOW
+  Grok AI.     
+  WHISPER FLOW.  
+  emergent.ai.                      
   
   
 🔴🟡🟢YT :                                       
