@@ -59,5 +59,5 @@ Runway – AI video & creative tools : https://runwayml.com/
 Perplexity AI Pro – Professional research/analysis (paid) : https://www.perplexity.ai/pro          
 
 
-
+Grok A
 
