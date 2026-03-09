@@ -65,7 +65,7 @@ Perplexity AI Pro – Professional research/analysis (paid) : https://www.perple
 
 
 ffreecodecamp : frontend , JS
-# TOOLS⚙️⚒️
+# TOOLS⚙️⚒️ fra
 w3schools : HTML
 roadmap.sh
 leetcode.
