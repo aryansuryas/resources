@@ -66,3 +66,12 @@ Perplexity AI Pro – Professional research/analysis (paid) : https://www.perple
 h
 ffreecodecamp : frontend , JS
 # TOOLS⚙️⚒️
+w3schools : HTML
+roadmap.sh
+leetcode.
+hackerrank.
+simplilearn .
+cursor ai... 
+claude ai
+GROK AI
+CURSOR AI
