@@ -64,7 +64,7 @@ Perplexity AI Pro – Professional research/analysis (paid) : https://www.perple
 
 
 
-ffreecodecamp : frontend , JS
+
 # TOOLS⚙️⚒️ fra
 w3schools : HTML
 roadmap.sh
@@ -75,3 +75,4 @@ cursor ai...
 claude ai
 GROK AI
 CURSOR AI
+ffreecodecamp : frontend , JS
