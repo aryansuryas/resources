@@ -65,7 +65,7 @@ Perplexity AI Pro – Professional research/analysis (paid) : https://www.perple
 
 
 
-# TOOLS⚙️⚒️ fra
+# TOOLS⚙️⚒️ frameworks
 w3schools : HTML
 roadmap.sh
 leetcode.
