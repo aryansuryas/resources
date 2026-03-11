@@ -79,5 +79,8 @@ ffreecodecamp : frontend , JS
 
 ## PLAN🪏💡
 # FRONTEND :
-HTML5 +CSS3 (REACT⚙️)
+ HTML5 +CSS3 (REACT⚙️)
 # BACKEND :
+FIREBASE
+# DATABASE :
+SUPERBASE
