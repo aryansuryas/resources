@@ -76,3 +76,6 @@ claude ai
 GROK AI
 CURSOR AI
 ffreecodecamp : frontend , JS
+
+## PLAN🪏💡
+
