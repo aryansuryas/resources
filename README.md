@@ -78,4 +78,4 @@ CURSOR AI
 ffreecodecamp : frontend , JS
 
 ## PLAN🪏💡
-
+# FRONTEND :
