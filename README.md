@@ -83,4 +83,4 @@ ffreecodecamp : frontend , JS
 # BACKEND :
 FIREBASE
 # DATABASE :
-SUPERBASE
+SUPERBASE not necessary
