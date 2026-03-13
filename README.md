@@ -77,7 +77,7 @@ GROK AI
 CURSOR AI
 ffreecodecamp : frontend , JS
 
-## PLAN🪏💡
+## PLAN🪏💡 FSD
 # FRONTEND :
  HTML5 +CSS3 (REACT⚙️)
 # BACKEND :
