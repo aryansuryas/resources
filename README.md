@@ -12,7 +12,8 @@
   emergent.ai.                      
   
   
-🔴🟡🟢YT :                                       
+🔴🟡🟢YT :   
+Kab
 Brocode                                                       
 engineering in kannada                                               
 Shradha kapra                                      
