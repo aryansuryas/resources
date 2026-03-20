@@ -6,7 +6,7 @@
   Caffine.ai       ✅               
   Google AI Studio                 
   Gemini.                 
-  Claude AI  
+  Claude AI by anthropic
   Grok AI.     
   WHISPER FLOW.  
   emergent.ai.                      
