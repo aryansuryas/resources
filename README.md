@@ -6,7 +6,7 @@
 
 ---
 
-## 📑 Table of Contents
+## 📑 Table of Contents. 
 
 - [🤖 AI Tools to Create Websites](#-ai-tools-to-create-websites)
 - [🧠 Top General AI Assistants](#-top-general-ai-assistants)
