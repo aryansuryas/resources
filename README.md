@@ -7,8 +7,6 @@
   Google AI Studio                 
   Gemini.                 
   Claude AI by anthropic
-  Grok AI.     
-  WHI      
   
   
 🔴🟡🟢YT :   
