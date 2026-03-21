@@ -8,8 +8,7 @@
   Gemini.                 
   Claude AI by anthropic
   Grok AI.     
-  WHISPER FLOW.  
-  emergent.ai.                      
+  WHI      
   
   
 🔴🟡🟢YT :   
