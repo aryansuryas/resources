@@ -6,11 +6,7 @@
   Caffine.ai       ✅               
   Google AI Studio                 
   Gemini.                 
-  Claude AI by anthropic
-  
-  
-🔴🟡🟢YT :   
-Kab
+  Claude A
 Brocode                                                       
 engineering in kannada                                               
 Shradha kapra                                      
