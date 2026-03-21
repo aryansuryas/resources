@@ -2,7 +2,7 @@
            
   🔴🟡🟢 AI Tools To Create Website..                         
   Bubble                     
-  Lovable                   
+  Lovable                     
   Caffine.ai       ✅               
   Google AI Studio                 
   Gemini.                 
