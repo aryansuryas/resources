@@ -1,6 +1,6 @@
 # Resources📚 & Links🔗
            
-# 🚀 Full Stack Developer – Resources, Tools & Learning Plan
+# 🚀 Full Stack Developer – Resources, Tools & Learning Plan 
 
 > A curated collection of AI tools, learning platforms, websites, and a personal roadmap for becoming a Full Stack Developer.
 
