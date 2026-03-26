@@ -147,3 +147,37 @@ git commit -m "message"
 ---
 
 > 💡 **Tip:** Always run `git status` before and after staging to make sure you're committing exactly what you intend!
+
+🌿 Branching & Merging
+bashgit branch                      # 📋 List all local branches (current branch has * )
+git branch -m main              # ✏️  Rename current branch to 'main'
+git checkout -b as              # 🌱 Create AND switch to a new branch called 'as'
+git checkout {branch_name}      # 🔀 Switch to an existing branch
+git diff {branch_name}          # 🔍 Compare differences between current branch and another
+git pull                        # ⬇️  Fetch + merge latest changes from remote into current branch
+```
+
+---
+
+### 🧠 How Branching Works
+```
+main ──────────────────────────────────▶
+         │
+         └──▶ as (your new branch)
+               ↓ make changes
+               ↓ git add . → git commit
+               ↓
+         merge back into main
+
+🔄 Typical Branch Workflow
+bashgit checkout -b as              # 1️⃣ Create & switch to new branch
+# ... make your changes ...
+git add .                       # 2️⃣ Stage changes
+git commit -m "feature done"    # 3️⃣ Commit on your branch
+git checkout main               # 4️⃣ Switch back to main
+git pull                        # 5️⃣ Get latest changes from remote
+git merge as                    # 6️⃣ Merge your branch into main
+git push origin main            # 7️⃣ Push merged code to GitHub
+
+📌 Key Concepts
+CommandWhat it doesgit branch📋 List all branches (* = current)git branch -m main✏️ Rename branch to maingit checkout -b as🌱 Create + switch to new branchgit checkout main🔀 Switch to existing branchgit diff branch_name🔍 See what's different between branchesgit pull⬇️ Pull latest from remote (always do this before merging!)
