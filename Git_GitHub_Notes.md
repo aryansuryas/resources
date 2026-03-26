@@ -172,7 +172,7 @@ git commit -m "message"
 | `git init` | 🏗️ Init new local repo |
 | `git remote add origin <url>` | 🔗 Link to GitHub |
 | `git remote -v` | 👁️ Verify remote URL |
-| `git pull` | ⬇️ Pull latest from remote |
+| `git pull origin main OR  git pull` | ⬇️ Pull latest from remote |
 | `git branch` | 🌿 List all branches |
 | `git branch -m main` | ✏️ Rename branch to main |
 | `git branch -M main` | ✏️ Force rename to main |
