@@ -1,4 +1,6 @@
-# 🐙 Git & GitHub — Complete Notes
+# 🐙
+<img width="1024" height="559" alt="image_9d9ea973-af83-4c12-8907-51dd9283baf5" src="https://github.com/user-attachments/assets/55c898bf-9ecf-47d9-99c1-1540a3a004fe" />
+ Git & GitHub — Complete Notes
 
 > A clean reference guide for everyday Git workflows, from setup to push.
 
