@@ -1,4 +1,4 @@
-# Resources📚 & Links🔗
+# Resources📚 & Links🔗📑
            
 # 🚀 Full Stack Developer – Resources, Tools & Learning Plan 
 
