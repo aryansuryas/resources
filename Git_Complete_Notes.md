@@ -4,7 +4,7 @@
 
 ---
 
-## ⚙️ Initial Setup (One-Time Global Config)
+## ⚙️ Initial Setup (One-Time Global Config).
 
 ```bash
 git config --global user.name "AS"
