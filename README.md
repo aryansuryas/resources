@@ -26,7 +26,7 @@
 
 | Tool | Link | Status |
 |------|------|--------|
-| Bubble | [bubble.io](https://bubble.io) | 🔴 |
+| Bubble | [bubble.io](https://bubble.io) |  |
 | Lovable | [lovable.dev](https://lovable.dev) | 🔴 |
 | Caffeine.ai | [caffeine.ai](https://caffeine.ai) | ✅ |
 | Google AI Studio | [aistudio.google.com](https://aistudio.google.com) | 🟡 |
