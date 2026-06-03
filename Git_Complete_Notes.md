@@ -11,7 +11,7 @@ git config --global user.name "AS"
 git config --global user.email "aryansuryasgowda@gmail.com"
 ```
 ## CHANGE FETCH AND PUSH
-To change BOTH fetch and push URLs simultaneously:bash
+To change BOTH fetch and push URLs simultaneously:bash go to crdentioal manager
 ```
 git remote set-url origin https://github.com
 ```
