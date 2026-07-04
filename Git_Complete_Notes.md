@@ -1,6 +1,5 @@
 
 # 🐙 Git & GitHub — Complete Notes
-> A clean reference guide for everyday Git workflows, from setup to push.
 "<img width="2752" height="1536" alt="Git_GitHub_workflow_infographic_…_202607042144" src="https://github.com/user-attachments/assets/8566d66f-94d1-4fc4-ad25-4abb9124fd93" />
 " />
 
