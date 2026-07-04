@@ -1,6 +1,6 @@
 # 🐙 Git & GitHub — Complete Notes
 > A clean reference guide for everyday Git workflows, from setup to push.
-<img width="1024" height="559" alt="image_9d9ea973-af83-4c12-8907-51dd9283baf5" src="![Uploading image.png…]()
+<img width="1024" height="559" alt="image_9d9ea973-af83-4c12-8907-51dd9283baf5" src="
 " />
 
 ---
