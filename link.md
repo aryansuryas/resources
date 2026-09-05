@@ -6,3 +6,8 @@ kinescope.io : to safeguard ur video from scren recording
 mind Lusters : Best WEbsite 
  to do the odinproject
 best backend plsylist
+
+
+-------
+FREE AI :
+FREEMODELS(https://freemodels.pro/chat/xd5b4rqmtorh1us)
