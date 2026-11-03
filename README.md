@@ -539,3 +539,5 @@ Supabase  (Optional — PostgreSQL-based, great with Firebase)
 | **AWS** | Amazon Web Services – cloud leader | [aws.amazon.com](https://aws.amazon.com) |
 | **Google Cloud (GCP)** | AI/ML strong cloud platform | [cloud.google.com](https://cloud.google.com) |
 | **Microsoft Azure** | Enterprise cloud platform | [azure.microsoft.co
+
+Arena.ai
